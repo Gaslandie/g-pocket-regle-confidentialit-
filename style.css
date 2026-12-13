@@ -62,7 +62,7 @@ p {
   color: var(--muted);
 }
 
-ul {
+ul, ol {
   margin: 0;
   padding-left: 22px;
   color: var(--muted);
@@ -118,7 +118,7 @@ h3 {
   margin: 1.5rem 0 0.5rem;
 }
 
-ul + p {
+ul + p, ol + p {
   margin-top: 1rem;
 }
 
