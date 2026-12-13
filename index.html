@@ -17,6 +17,7 @@
       <p class="date">Mise à jour le <time datetime="2026-12-13">13 décembre 2026</time></p>
       <nav aria-label="Accès direct">
         <a href="#drive">Gérer mes sauvegardes</a>
+        <a href="#diagnostics">Signaler les pannes</a>
         <a href="#conservation">Comprendre les durées</a>
         <a href="#suppression">Demander une suppression</a>
       </nav>
@@ -56,12 +57,20 @@
       <p>Pour récupérer un dossier, choisissez <strong>Restaurer depuis Drive</strong> avec le même compte. Vérifiez la date et le contenu avant de confirmer. La restauration peut remplacer les données actuelles de votre commerce.</p>
     </section>
 
+    <section class="card" id="diagnostics">
+      <h2>Signaler les pannes</h2>
+      <p>Dans les versions qui proposent cette option, <strong>Paramètres → Signaler les pannes</strong> permet d’aider GassTech Solutions à repérer et corriger les erreurs. Ce choix est désactivé au départ. Le refuser ne change ni votre accès ni votre essai.</p>
+      <p>Si vous l’autorisez, Google Firebase Crashlytics traite des rapports techniques pour GassTech Solutions. Ils peuvent indiquer les plantages, les blocages, certaines erreurs récupérables, les instructions du programme concernées, l’état de l’application, sa version, le modèle du téléphone, la version d’Android et des identifiants d’installation et de session. La connexion utilise Internet et peut transmettre votre adresse IP à Google. Des rapports peuvent rester temporairement sur le téléphone avant leur envoi.</p>
+      <p>Nous ne joignons à ces rapports ni le journal de caisse, ni les fiches clients, ni les factures, ni les copies Drive, ni les codes d’accès. Un rapport système peut toutefois contenir des détails techniques sur l’erreur. Nous utilisons ces informations pour la fiabilité de KobiriGo, sans suivi publicitaire.</p>
+      <p>Vous pouvez retirer votre accord au même endroit. Fermez complètement l’application et rouvrez-la pour arrêter aussi la collecte Android en cours. Les rapports déjà transmis restent soumis aux délais de conservation. Ce réglage ne modifie pas le partage de diagnostics que vous gérez dans Android pour Google Play.</p>
+    </section>
+
     <section class="card">
       <h2>Qui reçoit les données ?</h2>
       <p>GassTech Solutions ne vend pas vos données. Les personnes chargées des licences et de l’assistance utilisent les informations nécessaires à ces services.</p>
       <ul>
         <li>Render héberge le service des licences et MongoDB Atlas héberge sa base de données. Les serveurs reçoivent également des informations techniques de connexion, dont l’adresse IP.</li>
-        <li>Google gère la connexion à votre compte et les copies Drive si vous utilisez ces fonctions. Lors de la recherche de mises à jour, Google Play peut traiter des informations sur l’appareil, la version installée et les composants de l’application.</li>
+        <li>Google gère la connexion à votre compte et les copies Drive si vous utilisez ces fonctions. Avec votre accord, Google traite aussi les rapports de panne via Firebase Crashlytics. Lors de la recherche de mises à jour, Google Play peut traiter des informations sur l’appareil, la version installée et les composants de l’application.</li>
         <li>Lorsque vous envoyez une pièce ou un message, l’application choisie, par exemple WhatsApp, et le destinataire peuvent recevoir le document, le numéro ou le texte transmis. Vérifiez le contenu et le destinataire avant l’envoi.</li>
       </ul>
       <p>Android peut vous demander de choisir un fichier ou une image pour importer ou partager une pièce. Le verrouillage biométrique, si vous l’activez, utilise le système du téléphone. Les communications avec le service des licences passent par HTTPS.</p>
@@ -69,6 +78,7 @@
 
     <section class="card" id="conservation">
       <h2>Combien de temps les données sont-elles conservées ?</h2>
+      <p><strong>Rapports de panne.</strong> Google indique conserver les traces de plantage et les identifiants associés pendant 90 jours avant de commencer leur suppression. Consultez les <a href="https://firebase.google.com/support/privacy?hl=fr">informations de confidentialité de Firebase</a>.</p>
       <p><strong>Sur le téléphone.</strong> Le dossier reste sur votre appareil tant que vous y conservez les données de KobiriGo. Certaines informations restent sur les pièces émises afin de permettre leur réédition fidèle.</p>
       <p><strong>Contacts et essais.</strong> Le service prévoit de retirer le nom, le téléphone et l’éventuelle adresse e-mail de certains dossiers après 90 jours.</p>
       <ul>
